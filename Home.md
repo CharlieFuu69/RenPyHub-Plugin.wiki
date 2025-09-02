@@ -1,0 +1,24 @@
+<p align="center">
+  <img width="100%" height="100%" alt="renpyhub-banner" src="https://github.com/user-attachments/assets/d5f08eee-eb7a-4868-8e76-106aba25962d" />
+</p>
+
+<h5 align = "center"> Página principal | Main page </h5>
+
+---
+
+> [!NOTE]
+> _**[ESP]:** Esta documentación puede estar sujeta a cambios a medida de que el plugin vaya recibiendo actualizaciones. Considera estar atento a las actualizaciones y a las nuevas adiciones en la documentación._
+>
+> _**[ENG]:** This documentation may be subject to change as the plugin receives updates. Please be sure to stay tuned for updates and new additions to the documentation._
+
+En esta wiki encontrarás toda la información que necesitas para implementar la gestión de assets de Ren'Py, usando la infraestructura de GitHub.
+
+In this wiki, you'll find all the information you need to implement Ren'Py asset management using GitHub's infrastructure.
+
+---
+
+<h4 align = "center"> ¿Quieres dar un vistazo antes de empezar? | Want to take a look before you start? </h4>
+<h5 align = "center">
+    <a href=""> Inicio rápido </a> |
+    <a href=""> Quick start </a>
+</h5>
