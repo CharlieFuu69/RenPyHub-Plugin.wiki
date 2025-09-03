@@ -26,4 +26,6 @@
 
 **[Tutorial de implementación][tutorial-esp]**
 
+---
+
 #### English-speaking users
