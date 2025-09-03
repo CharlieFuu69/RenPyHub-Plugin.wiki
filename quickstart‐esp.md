@@ -74,5 +74,5 @@ Aquí te va un resumen explicado al detalle, de qué contiene exactamente el pro
 <h4 align = "center"> ¿Donde quieres ir ahora? </h4>
 <h5 align = "center">
     <a href="https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki"> Página principal </a> | 
-    <a href=""> Indicaciones y recomendaciones </a>
+    <a href="https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/advices%E2%80%90esp"> Indicaciones y recomendaciones </a>
 </h5>
