@@ -2,7 +2,7 @@
   <img width="100%" height="100%" alt="renpyhub-banner" src="https://github.com/user-attachments/assets/d5f08eee-eb7a-4868-8e76-106aba25962d" />
 </p>
 
-<h5 align = "center"> Inicio rápido </h5>
+<h3 align = "center"> Inicio rápido </h3>
 
 ### 1. Adquirir el proyecto de ejemplo.
 
@@ -15,17 +15,59 @@ git clone https://github.com/CharlieFuu69/RenPy_Asset_Download_Complement.git
 
 Este proyecto de prueba está ajustado para realizar la descarga de tres archivos de muestra (bytes vacíos) de 150 MB cada uno. El código que da vida al plugin se encuentra dentro de la carpeta `/game/RenPyHub-Plugin`, por si quieres examinarlo.
 
+---
 
-### 2. ¿Qué necesitas para implementar este plugin en tu juego?
+### 2. ¿Qué scripts contiene el proyecto de prueba?
 
-Este plugin está creado principalmente con el propósito de manejar paquetes RPA de tu juego, aunque también puede manejar otro tipo de archivos sin problemas. Si lo quieres usar para gestionar principalmente paquetes RPA de tu juego, entonces necesitas tener en cuenta los siguientes requisitos:
+Aquí te va un resumen explicado al detalle, de qué contiene exactamente el proyecto de muestra de Ren'PyHub. Mira a continuación:
 
-* **2.1. SEPARAR EL "CÓDIGO PRINCIPAL" DEL "CÓDIGO SECUNDARIO" DE TU JUEGO:**
-    
-    Para gestionar aquellos paquetes que contengan código de tu juego, debes asumir que tu juego tiene **"assets esenciales"** para ejecutarse, y también **"assets secundarios"**. Puedes considerar como "assets esenciales" a los assets y scripts que te entrega Ren'Py por defecto (como `gui.rpy`, `options.rpy`, `screens.rpy`), las imágenes por defecto de `/game/gui`, y cualquier script que contenga a tu `label splashscreen` (la pantalla de presentación) y el `label start` (si no se encuentra, Ren'Py retornará una excepción de `could not find label start`).
+* **2.1. Script `/game/RenPyHub-Plugin/handlers.rpy`:**
 
-    Estos archivos de código y recursos que son los principales del juego, deben estar en un paquete RPA desde que el jugador descarga el archivo ZIP con tu juego. Por supuesto, el plugin de Ren'PyHub debe estar también presente como parte de ese paquete que contiene los recursos principales, pues es el encargado de descargar los paquetes RPA adicionales con los recursos secundarios. Considera como "recursos secundarios" a los scripts que contienen el código de la historia de tu juego, y los assets que son utilizados en el código de la historia.
+  Este script contiene los manipuladores de datos necesarios para manejar los procedimientos de comprobación de actualizaciones (clase `UpdateHandler()`) y el gestor de descarga de recursos (clase `DownloadHandler()`).
 
-* **2.2. CREAR UN REPOSITORIO DE GITHUB (PRIVADO O PÚBLICO):**
+* **2.2. Script `/game/RenPyHub-Plugin/sample_interface.rpy`:**
 
-    Esto es esencial si se trata de utilizar Ren'PyHub, ya que el plugin consiste en utilizar la infraestructura de GitHub como CDN del juego. Crea un repositorio privado o público (según sea tu preferencia), y dentro de tu repositorio crea un **"Release"** con un tag sencillo. Deposita todos los paquetes RPA que constituyen los assets secundarios de tu juego
+  Este script contiene la interfaz de muestra para mostrar cada actividad posible en el flujo de trabajo general de Ren'PyHub, así como también los bloques de estilos adicionales para cuestiones de estética. En detalle estas son las screens presentes en el script, y su utilidad esperada:
+
+  - **2.2.1. Screen `check_updates`:**
+
+    Esta screen posee el flujo de trabajo para la búsqueda de actualizaciones de recursos. Espera hasta que el proceso de comprobación finalice, o bien, aborda los errores que hayan ocurrido durante la comprobación, generalmente ocasionados por fallos de conexión a internet. En un caso de uso real, esta screen y su flujo deben estar presentes de manera obligatoria.
+
+  - **2.2.2. Screen `download_assets`:**
+ 
+    <img width="60%" height="60%" alt="image" src="https://github.com/user-attachments/assets/aa27962a-ef64-462c-ba59-7d1fddbe9ffc" />
+ 
+    Esta screen posee el flujo de trabajo para la descarga de recursos (en caso de que sea requerido). Al igual que en la screen `check_updates`, esta screen espera hasta que el proceso de descarga de datos termine, o bien, aborda los errores que hayan ocurrido durante la descarga. En un caso de uso real, esta screen y su flujo deben estar presentes de manera obligatoria.
+
+  - **2.2.3. Screen `msg_dl_confirmation`:**
+ 
+    <img width="60%" height="60%" alt="image" src="https://github.com/user-attachments/assets/f0696317-b736-4848-93a9-48fa0c036358" />
+ 
+    Esta screen es una ventana de notificación para confirmar una eventual descarga de recursos. Tiene como objetivo mostrar el tamaño total esperado a descargar, y avisar que la velocidad de descarga puede variar en función del tráfico presente en GitHub, o de la calidad de conexión a internet. En un caso de uso real, esta screen es opcional de agregar, pero es recomendable mostrarle al jugador una confirmación antes de descargar los recursos.
+
+  - **2.2.4. Screen `msg_global_update`:**
+ 
+    <img width="60%" height="60%" alt="image" src="https://github.com/user-attachments/assets/9793d7a2-4ebf-4ee7-9180-19516c2c2492" />
+
+    Esta screen es una ventana de notificación para anunciar al jugador que hay una nueva versión disponible del juego. Se muestra si la versión adjuntada en el archivo de control `game_status.json` difiere de la versión existente en la constante `config.version` de `options.rpy`, con el objetivo de que el jugador vaya al sitio web del desarrollador y descargue el nuevo ejecutable compilado del juego. En un caso de uso real, se recomienda que esta screen sea implementada.
+
+  - **2.2.5. Screen `msg_maintenance_notice`:**
+ 
+    <img width="60%" height="60%" alt="image" src="https://github.com/user-attachments/assets/24572267-cc9f-4ab2-9c5e-049d183de0f4" />
+ 
+    Esta screen es una ventana de notificación que se muestra cuando el juego se encuentra bajo labores de mantenimiento (si aplica), cuyo comportamiento es controlado desde el archivo de control `game_status.json`. En un caso de uso real, es meramente opcional el implementar labores de mantenimiento, pero puede ser útil si quieres que el jugador no acceda temporalmente al juego mientras estés actualizando paquetes alojados en tu repositorio de GitHub.
+
+  - **2.2.6. Screen `msg_dl_network_error`:**
+ 
+    <img width="60%" height="60%" alt="image" src="https://github.com/user-attachments/assets/79056316-ab93-489d-aa39-9a6fd5983d08" />
+ 
+    Esta screen es una ventana de notificación que se muestra cuando ocurre un error de conexión durante el procedimiento de búsqueda de actualizaciones (`UpdateHandler()`) o durante la descarga de datos (`DownloadHandler()`). En un caso de uso real, esta screen debería ser implementada de manera obligatoria para poder notificar errores durante la marcha.
+
+  - **2.2.7. Screen `msg_dl_complete`:**
+ 
+    <img width="60%" height="60%" alt="image" src="https://github.com/user-attachments/assets/52bb5d45-9f37-4096-8daa-ad25bbc2fbf1" />
+ 
+    Esta screen es una ventana de notificación que se muestra cuando el proceso de descarga de datos termina de manera exitosa. En un caso de uso real, se recomienda implementar esta screen para avisar al jugador de que el juego necesita ser reiniciado para aplicar los cambios.
+
+---
+
