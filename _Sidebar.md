@@ -9,7 +9,7 @@
 [tutorial-esp]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/tutorial%E2%80%90esp
 
 <p align="center">
-  <img width="60%" height="60%" alt="renpyhub-banner" src="https://github.com/user-attachments/assets/8fd2c61b-81be-43bd-b53f-b1628bcdeb2f" />
+  <img width="100%" height="100%" alt="renpyhub-banner" src="https://github.com/user-attachments/assets/8fd2c61b-81be-43bd-b53f-b1628bcdeb2f" />
 </p>
 
 <h2 align = "center"> Índice | Index </h2>
