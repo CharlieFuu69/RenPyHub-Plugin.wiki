@@ -2,7 +2,7 @@
   <img width="100%" height="100%" alt="renpyhub-banner" src="https://github.com/user-attachments/assets/d5f08eee-eb7a-4868-8e76-106aba25962d" />
 </p>
 
-<h5 align = "center"> Página principal | Main page </h5>
+<h3 align = "center"> Página principal | Main page </h3>
 
 ---
 
