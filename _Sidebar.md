@@ -8,5 +8,4 @@
 [faq-03]: https://github.com/CharlieFuu69/RenPy_RhythmBeats/wiki/FAQ#-2-cu%C3%A1les-son-los-requerimientos-m%C3%ADnimos-del-juego-
 
 
-<h2 align = "center"> Índice de la documentación </h2>
-<h2 align = "center"> Documentation Index </h2>
+<h2 align = "center"> Índice | Index </h2>
