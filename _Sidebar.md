@@ -15,6 +15,8 @@
 [documentation-esp-03-03]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/documentation%E2%80%90esp#33-funci%C3%B3n-sha256sumfn-bufsize
 [documentation-esp-03-04]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/documentation%E2%80%90esp#34-funci%C3%B3n-datasizelength
 
+[tutorial-esp]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/tutorial%E2%80%90esp
+
 
 <p align="center">
   <img width="100%" height="100%" alt="renpyhub-banner" src="https://github.com/user-attachments/assets/8fd2c61b-81be-43bd-b53f-b1628bcdeb2f" />
@@ -41,6 +43,8 @@
 >    *    [3.2. Clase `DownloadHandler()`][documentation-esp-03-02]
 >    *    [3.3. Función `sha256sum()`][documentation-esp-03-03]
 >    *    [3.4. Función `datasize()`][documentation-esp-03-04]
+
+**[Tutorial de implementación][tutorial-esp]**
 
 ---
 
