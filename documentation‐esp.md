@@ -2,7 +2,7 @@
   <img width="100%" height="100%" alt="renpyhub-banner" src="https://github.com/user-attachments/assets/c69c9d56-8cf5-4e39-bc3f-170b5f116c94" />
 </p>
 
-<h3 align = "center"> Documentación de Ren'PyHub </h3>
+<h2 align = "center"> Documentación de Ren'PyHub </h2>
 
 En esta sección verás de manera más detallada el uso de las clases, funciones y ajustes que Ren'PyHub pone a disposición de tu proyecto, lo que ayudará a que entiendas el "por qué" del flujo de trabajo que este plugin necesita para su correcto funcionamiento.
 
@@ -11,7 +11,7 @@ En esta sección verás de manera más detallada el uso de las clases, funciones
 
 ---
 
-### 1. Archivo de control del juego.
+## 1. Archivo de control del juego.
 
 > [!NOTE]
 > - **Archivo de origen:** `<Tu repositorio>/game_status.json`
@@ -47,7 +47,7 @@ Las keys dentro del archivo de control esperan los siguientes datos:
 
 ---
 
-### 2. Constantes de ajustes.
+## 2. Constantes de ajustes.
 
 > [!NOTE]
 > - **Archivo de origen:** `/RenPyHub-Plugin/config.rpy`
@@ -109,7 +109,7 @@ El script `config.rpy` tiene como propósito configurar el entorno de trabajo de
 
 ---
 
-### 3. Manipuladores de datos.
+## 3. Manipuladores de datos.
 
 > [!NOTE]
 > - **Archivo de origen:** `/RenPyHub-Plugin/handlers.rpy`
@@ -117,7 +117,7 @@ El script `config.rpy` tiene como propósito configurar el entorno de trabajo de
 
 El script `handlers.rpy` contiene el "núcleo" de Ren'PyHub, es decir, los elementos que controlan todo lo referente a las peticiones HTTP, la comprobación de actualizaciones y la descarga de datos. A continuación se indican las clases, métodos y funciones necesarias para trabajar con el plugin:
 
-#### **3.1. Clase `UpdateHandler(bufsize=1048576, http_timeout=10)`:**
+### 3.1. Clase `UpdateHandler(bufsize=1048576, http_timeout=10)`:
 
   Esta clase es un gestor completo para manipular las actualizaciones de paquetes en el juego, al utilizar GitHub como CDN para el juego.
 
@@ -197,7 +197,7 @@ El script `handlers.rpy` contiene el "núcleo" de Ren'PyHub, es decir, los eleme
 
 ---
 
-#### **3.2. Clase `DownloadHandler(packages, **kwargs)`:**
+### 3.2. Clase `DownloadHandler(packages, **kwargs)`:
 
   Esta clase se encarga de gestionar el procedimiento de descarga de datos del juego. Utiliza los datos recopilados por la clase `UpdateHandler()` para descargar una cola de paquetes, y la lógica de descarga es a prueba de interrupciones. Toda descarga interrumpida de un paquete por fallos de conexión u otros, se reanudará desde el byte en el que ocurrió la falla.
 
@@ -262,7 +262,7 @@ El script `handlers.rpy` contiene el "núcleo" de Ren'PyHub, es decir, los eleme
 
 ---
 
-### 4. Funciones utilitarias.
+## 4. Funciones utilitarias.
 
 > [!NOTE]
 > - **Archivo de origen:** `/RenPyHub-Plugin/handlers.rpy`
@@ -270,7 +270,7 @@ El script `handlers.rpy` contiene el "núcleo" de Ren'PyHub, es decir, los eleme
 
 El script `handlers.rpy`, además de tener los manipuladores de datos, posee unas funciones adicionales que son utilizadas en el flujo de trabajo interno de Ren'PyHub, pero que de igual manera los puedes utilizar en alguna cosa diferente de lo que involucra al plugin. En resumen, los puedes usar para otra cosa que necesites en tu juego. Vamos allá!
 
-#### **4.1. Función `sha256sum(fn, bufsize)`.**
+### 4.1. Función `sha256sum(fn, bufsize)`:
 
   Esta es una función utilitaria que es empleada por Ren'PyHub dentro de su flujo de trabajo para digerir un archivo y obtener su Hash SHA-256.
 
@@ -286,7 +286,7 @@ El script `handlers.rpy`, además de tener los manipuladores de datos, posee una
 
 ---
 
-#### **4.2. Función `datasize(length)`:**
+### 4.2. Función `datasize(length)`:
 
   Esta función se encarga de convertir un número entero que representa una longitud de bytes, y retorna una string con la cantidad convertida en kB, MB o GB.
 
