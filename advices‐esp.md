@@ -2,13 +2,13 @@
   <img width="100%" height="100%" alt="renpyhub-banner" src="https://github.com/user-attachments/assets/c69c9d56-8cf5-4e39-bc3f-170b5f116c94" />
 </p>
 
-<h3 align = "center"> Indicaciones y recomendaciones </h3>
+<h2 align = "center"> Indicaciones y recomendaciones </h2>
 
 En esta sección verás todo lo que necesitas saber antes de implementar Ren'PyHub por completo en tu juego, pues el juego debe ser preparado para que funcione con una lógica o flujo de trabajo en específico, si es que pretendes utilizar este plugin para gestionar tus recursos (paquetes RPA). Quédate para conocer más información que deberías tener en cuenta antes de utilizar Ren'PyHub.
 
 ---
 
-### 1. ¿Cómo deberías organizar tu juego?
+## 1. ¿Cómo deberías organizar tu juego?
 
 Primero, debes considerar que el juego internamente debe ser seccionado de tal manera que haya "recursos esenciales" y "recursos secundarios", haciendo alusión a que habrán assets que si o si deberán ser distribuidos con el ejecutable, mientras que los demás paquetes RPA serán descargados In-Game al ejecutar el juego. Vamos a ver una explicación más profunda.
 
