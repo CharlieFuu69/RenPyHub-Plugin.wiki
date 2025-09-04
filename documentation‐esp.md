@@ -117,7 +117,7 @@ El script `config.rpy` tiene como propósito configurar el entorno de trabajo de
 
 El script `handlers.rpy` contiene el "núcleo" de Ren'PyHub, es decir, los elementos que controlan todo lo referente a las peticiones HTTP, la comprobación de actualizaciones y la descarga de datos. A continuación se indican las clases, métodos y funciones necesarias para trabajar con el plugin:
 
-* **3.1. Clase `UpdateHandler(bufsize=1048576, http_timeout=10)`:**
+#### **3.1. Clase `UpdateHandler(bufsize=1048576, http_timeout=10)`:**
 
   Esta clase es un gestor completo para manipular las actualizaciones de paquetes en el juego, al utilizar GitHub como CDN para el juego.
 
@@ -197,7 +197,7 @@ El script `handlers.rpy` contiene el "núcleo" de Ren'PyHub, es decir, los eleme
 
 ---
 
-* **3.2. Clase `DownloadHandler(packages, **kwargs)`:**
+#### **3.2. Clase `DownloadHandler(packages, **kwargs)`:**
 
   Esta clase se encarga de gestionar el procedimiento de descarga de datos del juego. Utiliza los datos recopilados por la clase `UpdateHandler()` para descargar una cola de paquetes, y la lógica de descarga es a prueba de interrupciones. Toda descarga interrumpida de un paquete por fallos de conexión u otros, se reanudará desde el byte en el que ocurrió la falla.
 
@@ -262,7 +262,7 @@ El script `handlers.rpy` contiene el "núcleo" de Ren'PyHub, es decir, los eleme
 
 ---
 
-* **3.3. Función `sha256sum(fn, bufsize)`.**
+#### **3.3. Función `sha256sum(fn, bufsize)`.**
 
   Esta es una función utilitaria que es empleada por Ren'PyHub dentro de su flujo de trabajo para digerir un archivo y obtener su Hash SHA-256.
 
@@ -278,7 +278,7 @@ El script `handlers.rpy` contiene el "núcleo" de Ren'PyHub, es decir, los eleme
 
 ---
 
-* **3.4. Función `datasize(length)`:**
+#### **3.4. Función `datasize(length)`:**
 
   Esta función se encarga de convertir un número entero que representa una longitud de bytes, y retorna una string con la cantidad convertida en kB, MB o GB.
 
