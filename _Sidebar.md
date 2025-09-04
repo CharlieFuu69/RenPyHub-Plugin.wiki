@@ -12,8 +12,9 @@
 [documentation-esp-03]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/documentation%E2%80%90esp#3-manipuladores-de-datos
 [documentation-esp-03-01]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/documentation%E2%80%90esp#31-clase-updatehandlerbufsize1048576-http_timeout10
 [documentation-esp-03-02]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/documentation%E2%80%90esp#32-clase-downloadhandlerpackages-kwargs
-[documentation-esp-03-03]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/documentation%E2%80%90esp#33-funci%C3%B3n-sha256sumfn-bufsize
-[documentation-esp-03-04]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/documentation%E2%80%90esp#34-funci%C3%B3n-datasizelength
+[documentation-esp-04]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/documentation%E2%80%90esp#4-funciones-utilitarias
+[documentation-esp-04-01]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/documentation%E2%80%90esp#41-funci%C3%B3n-sha256sumfn-bufsize
+[documentation-esp-04-02]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/documentation%E2%80%90esp#42-funci%C3%B3n-datasizelength
 
 [tutorial-esp]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/tutorial%E2%80%90esp
 
@@ -37,8 +38,9 @@
 > * [3. Manipuladores de datos][documentation-esp-03]
 >    *    [3.1. Clase `UpdateHandler()`][documentation-esp-03-01]
 >    *    [3.2. Clase `DownloadHandler()`][documentation-esp-03-02]
->    *    [3.3. Función `sha256sum()`][documentation-esp-03-03]
->    *    [3.4. Función `datasize()`][documentation-esp-03-04]
+> * [4. Funciones utilitarias]
+>    *    [4.1. Función `sha256sum()`][documentation-esp-04-01]
+>    *    [4.2. Función `datasize()`][documentation-esp-04-02]
 
 **[Tutorial de implementación][tutorial-esp]**
 
