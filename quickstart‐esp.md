@@ -2,7 +2,7 @@
   <img width="100%" height="100%" alt="renpyhub-banner" src="https://github.com/user-attachments/assets/c69c9d56-8cf5-4e39-bc3f-170b5f116c94" />
 </p>
 
-<h2 align = "center"> Inicio rápido </h3>
+<h2 align = "center"> Inicio rápido </h2>
 
 ## 1. Adquirir el proyecto de ejemplo.
 
