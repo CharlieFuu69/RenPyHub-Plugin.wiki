@@ -262,7 +262,15 @@ El script `handlers.rpy` contiene el "núcleo" de Ren'PyHub, es decir, los eleme
 
 ---
 
-#### **3.3. Función `sha256sum(fn, bufsize)`.**
+### 4. Funciones utilitarias.
+
+> [!NOTE]
+> - **Archivo de origen:** `/RenPyHub-Plugin/handlers.rpy`
+> - **Tipo de archivo:** Script del Plugin de Ren'PyHub (evitar modificar este script).
+
+El script `handlers.rpy`, además de tener los manipuladores de datos, posee unas funciones adicionales que son utilizados en el flujo de trabajo interno de Ren'PyHub, pero que de igual manera los puedes utilizar en alguna cosa diferente de lo que involucra al plugin, es decir, los puedes usar para otra cosa que necesites en tu juego. Vamos allá!
+
+#### **4.1. Función `sha256sum(fn, bufsize)`.**
 
   Esta es una función utilitaria que es empleada por Ren'PyHub dentro de su flujo de trabajo para digerir un archivo y obtener su Hash SHA-256.
 
@@ -278,7 +286,7 @@ El script `handlers.rpy` contiene el "núcleo" de Ren'PyHub, es decir, los eleme
 
 ---
 
-#### **3.4. Función `datasize(length)`:**
+#### **4.2. Función `datasize(length)`:**
 
   Esta función se encarga de convertir un número entero que representa una longitud de bytes, y retorna una string con la cantidad convertida en kB, MB o GB.
 
