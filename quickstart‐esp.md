@@ -2,9 +2,9 @@
   <img width="100%" height="100%" alt="renpyhub-banner" src="https://github.com/user-attachments/assets/c69c9d56-8cf5-4e39-bc3f-170b5f116c94" />
 </p>
 
-<h3 align = "center"> Inicio rápido </h3>
+<h2 align = "center"> Inicio rápido </h3>
 
-### 1. Adquirir el proyecto de ejemplo.
+## 1. Adquirir el proyecto de ejemplo.
 
 Actualmente Ren'PyHub pone a disposición de todos los usuarios un proyecto de ejemplo que contiene el flujo de trabajo esperado para el sistema de descargas, incluyendo un diseño de UI de prueba.
 
@@ -17,7 +17,7 @@ Este proyecto de prueba está ajustado para realizar la descarga de tres archivo
 
 ---
 
-### 2. ¿Qué scripts contiene el proyecto de prueba?
+## 2. ¿Qué scripts contiene el proyecto de prueba?
 
 Aquí te va un resumen explicado al detalle, de qué contiene exactamente el proyecto de muestra de Ren'PyHub. Mira a continuación:
 
