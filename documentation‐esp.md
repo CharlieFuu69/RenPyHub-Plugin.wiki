@@ -268,7 +268,7 @@ El script `handlers.rpy` contiene el "núcleo" de Ren'PyHub, es decir, los eleme
 > - **Archivo de origen:** `/RenPyHub-Plugin/handlers.rpy`
 > - **Tipo de archivo:** Script del Plugin de Ren'PyHub (evitar modificar este script).
 
-El script `handlers.rpy`, además de tener los manipuladores de datos, posee unas funciones adicionales que son utilizados en el flujo de trabajo interno de Ren'PyHub, pero que de igual manera los puedes utilizar en alguna cosa diferente de lo que involucra al plugin, es decir, los puedes usar para otra cosa que necesites en tu juego. Vamos allá!
+El script `handlers.rpy`, además de tener los manipuladores de datos, posee unas funciones adicionales que son utilizadas en el flujo de trabajo interno de Ren'PyHub, pero que de igual manera los puedes utilizar en alguna cosa diferente de lo que involucra al plugin. En resumen, los puedes usar para otra cosa que necesites en tu juego. Vamos allá!
 
 #### **4.1. Función `sha256sum(fn, bufsize)`.**
 
