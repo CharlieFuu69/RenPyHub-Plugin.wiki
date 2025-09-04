@@ -103,5 +103,5 @@ Primero, debes considerar que el juego internamente debe ser seccionado de tal m
 <h4 align = "center"> ¿Donde quieres ir ahora? </h4>
 <h5 align = "center">
     <a href="https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/quickstart%E2%80%90esp"> Inicio rápido </a> | 
-    <a href="https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/tutorial%E2%80%90esp"> Tutorial de implementación </a>
+    <a href="https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/tutorial%E2%80%90esp"> Documentación de Ren'PyHub </a>
 </h5>
