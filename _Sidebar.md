@@ -38,7 +38,7 @@
 > * [3. Manipuladores de datos][documentation-esp-03]
 >    *    [3.1. Clase `UpdateHandler()`][documentation-esp-03-01]
 >    *    [3.2. Clase `DownloadHandler()`][documentation-esp-03-02]
-> * [4. Funciones utilitarias]
+> * [4. Funciones utilitarias][documentation-esp-04]
 >    *    [4.1. Función `sha256sum()`][documentation-esp-04-01]
 >    *    [4.2. Función `datasize()`][documentation-esp-04-02]
 
