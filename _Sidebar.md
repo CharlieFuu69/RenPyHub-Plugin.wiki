@@ -38,11 +38,8 @@
 > * [2. Constantes de ajustes][documentation-esp-02]
 > * [3. Manipuladores de datos][documentation-esp-03]
 >    *    [3.1. Clase `UpdateHandler()`][documentation-esp-03-01]
->
 >    *    [3.2. Clase `DownloadHandler()`][documentation-esp-03-02]
->
 >    *    [3.3. Función `sha256sum()`][documentation-esp-03-03]
->
 >    *    [3.4. Función `datasize()`][documentation-esp-03-04]
 
 ---
