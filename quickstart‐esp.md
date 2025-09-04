@@ -10,7 +10,7 @@ Actualmente Ren'PyHub pone a disposición de todos los usuarios un proyecto de e
 
 Puedes adquirir el proyecto de prueba yendo al **[Release más reciente]()**, o bien, clonando directamente el repositorio en tu directorio de proyectos de Ren'Py, usando el siguiente comando:
 ```
-git clone https://github.com/CharlieFuu69/RenPy_Asset_Download_Complement.git
+git clone https://github.com/CharlieFuu69/RenPyHub-Plugin.git
 ```
 
 Este proyecto de prueba está ajustado para realizar la descarga de tres archivos de muestra (bytes vacíos) de 150 MB cada uno. El código que da vida al plugin se encuentra dentro de la carpeta `/game/RenPyHub-Plugin`, por si quieres examinarlo.
