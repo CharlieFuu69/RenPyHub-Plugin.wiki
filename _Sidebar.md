@@ -1,7 +1,7 @@
 <!-- Documentación en español -->
 [quickstart-esp]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/quickstart%E2%80%90esp
 [quickstart-esp-01]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/quickstart%E2%80%90esp#1-adquirir-el-proyecto-de-ejemplo
-[quickstart-esp-02]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/quickstart%E2%80%90esp#2-qu%C3%A9-scripts-contiene-el-proyecto-de-prueba
+[quickstart-esp-02]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/quickstart%E2%80%90esp#2-qu%C3%A9-scripts-contiene-el-plugin
 
 [advices-esp]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/advices%E2%80%90esp
 [advices-esp-01]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/advices%E2%80%90esp#1-c%C3%B3mo-deber%C3%ADas-organizar-tu-juego
@@ -34,7 +34,7 @@
 **[Inicio rápido][quickstart-esp]**
 >
 > * [1. Adquirir el proyecto de ejemplo][quickstart-esp-01]
-> * [2. ¿Qué scripts contiene el proyecto de prueba?][quickstart-esp-02]
+> * [2. ¿Qué scripts contiene el plugin?][quickstart-esp-02]
 
 **[Indicaciones y recomendaciones][advices-esp]**
 > * [1. ¿Cómo deberías organizar tu juego?][advices-esp-01]
