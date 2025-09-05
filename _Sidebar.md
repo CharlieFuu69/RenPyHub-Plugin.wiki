@@ -17,6 +17,9 @@
 [documentation-esp-04-02]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/documentation%E2%80%90esp#42-funci%C3%B3n-datasizelength
 
 [tutorial-esp]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/tutorial%E2%80%90esp
+[tutorial-esp-01]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/tutorial%E2%80%90esp#1-preparar-a-github-para-tu-juego
+[tutorial-esp-01-01]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/tutorial%E2%80%90esp#11-crear-un-repositorio-de-github
+[tutorial-esp-01-01]:
 
 
 <h2 align = "center"> Índice | Index </h2>
@@ -43,6 +46,15 @@
 >    *    [4.2. Función `datasize()`][documentation-esp-04-02]
 
 **[Tutorial de implementación][tutorial-esp]**
+>
+> * [1. Preparar a GitHub para tu juego][tutorial-esp-01]
+>    *    [1.1. Crear un repositorio de GitHub.][tutorial-esp-01-01]
+>    *    [1.2. Creando el archivo de control `game_status.json`.]
+>    *    [1.3. Cargando los recursos de tu juego en un Release.]
+>    *    [1.4. ¿Cómo obtener un Token de Acceso?]
+> * [2. Implementación de Ren'PyHub en tu juego.]
+>    *    [2.1. ¿Cómo instalar el plugin?]
+>    *    [2.2. Configurando Ren'PyHub.]
 
 ---
 
