@@ -5,6 +5,7 @@
 
 [advices-esp]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/advices%E2%80%90esp
 [advices-esp-01]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/advices%E2%80%90esp#1-c%C3%B3mo-deber%C3%ADas-organizar-tu-juego
+[advices-esp-02]: 
 
 [documentation-esp]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/documentation%E2%80%90esp
 [documentation-esp-01]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/documentation%E2%80%90esp#1-archivo-de-control-del-juego
@@ -36,8 +37,9 @@
 > * [1. Adquirir el proyecto de ejemplo][quickstart-esp-01]
 > * [2. ¿Qué scripts contiene el plugin?][quickstart-esp-02]
 
-**[Indicaciones y recomendaciones][advices-esp]**
+**[Indicaciones y consideraciones][advices-esp]**
 > * [1. ¿Cómo deberías organizar tu juego?][advices-esp-01]
+> * [2. Límites de la API de GitHub][advices-esp-02]
 
 **[Documentación de Ren'PyHub][documentation-esp]**
 >
