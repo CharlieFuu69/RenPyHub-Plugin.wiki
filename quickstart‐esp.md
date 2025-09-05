@@ -25,7 +25,7 @@ Aquí te va un resumen explicado al detalle, de qué contiene exactamente el pro
 
   Este script contiene los manipuladores de datos necesarios para manejar los procedimientos de comprobación de actualizaciones (clase `UpdateHandler()`) y el gestor de descarga de recursos (clase `DownloadHandler()`).
 
-* **2.2. Script `/game/RenPyHub-Plugin/sample_interface.rpy`:**
+* **2.2. Script `/game/RenPyHub-Plugin/screens.rpy`:**
 
   Este script contiene la interfaz de muestra para mostrar cada actividad posible en el flujo de trabajo general de Ren'PyHub, así como también los bloques de estilos adicionales para cuestiones de estética. En detalle estas son las screens presentes en el script, y su utilidad esperada:
 
@@ -68,6 +68,14 @@ Aquí te va un resumen explicado al detalle, de qué contiene exactamente el pro
     <img width="60%" height="60%" alt="image" src="https://github.com/user-attachments/assets/52bb5d45-9f37-4096-8daa-ad25bbc2fbf1" />
  
     Esta screen es una ventana de notificación que se muestra cuando el proceso de descarga de datos termina de manera exitosa. En un caso de uso real, se recomienda implementar esta screen para avisar al jugador de que el juego necesita ser reiniciado para aplicar los cambios.
+
+* **2.3. Script `/game/RenPyHub-Plugin/config.rpy`:**
+  
+  Este script contiene la configuración necesaria para que Ren'PyHub funcione en cualquier juego. En términos más relajados, es como un formulario donde van los datos necesarios para que Ren'PyHub se ponga en contacto con GitHub, y haga su magia.
+
+* **2.4. Script `/game/RenPyHub-Plugin/workflow.rpy`:**
+
+  Este script contiene el flujo de trabajo estándar del plugin, tanto por la secuencia de búsqueda de actualizaciones como la secuencia para la descarga de datos y reinicio del juego al finalizar una descarga.
 
 ---
 
