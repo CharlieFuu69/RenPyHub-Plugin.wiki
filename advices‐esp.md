@@ -100,6 +100,53 @@ Primero, debes considerar que el juego internamente debe ser seccionado de tal m
 
 ---
 
+## 2. Límites de la API de GitHub.
+
+Aquí debemos tomar consideración de que, si bien podemos usar GitHub como CDN para nuestros juegos, las consultas a la API y las consultas en general a los servicios de GitHub poseen ciertos límites, tanto para usuarios gratuitos como usuarios de categoría Enterprise. En la práctica (incluso si eres un usuario gratuito), si almacenas pocos paquetes de recursos en GitHub el impacto en las peticiones hacia la API van a ser imperceptibles, puesto que de base Ren'PyHub solo realiza un total de 2 peticiones a la API (sumado a la cantidad de paquetes que hayas subido).
+
+De igual manera, pongo a disposición de todos la información de las limitantes de la API de GitHub.
+
+---
+
+### 2.1. Peticiones no autenticadas.
+
+> [!IMPORTANT]
+> Referencia de documentación de GitHub: **[Límite primario para usuarios no autenticados](https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api?apiVersion=2022-11-28#primary-rate-limit-for-unauthenticated-users)**.
+
+Si eres un usuario haciendo peticiones no autenticadas (es decir, que utilizan la API sin un token de acceso), estás limitado a adquirir información que únicamente sea pública. Para acceder a repositorios privados, es de carácter mandatorio contar con un token de acceso para autenticar.
+
+Todos aquellos usuarios no autenticados, están limitados a realizar un máximo de **60 peticiones por hora**, considerando la dirección IP desde donde provino la petición.
+
+---
+
+### 2.2. Peticiones autenticadas.
+
+> [!IMPORTANT]
+> Referencia de documentación de GitHub: **[Límite primario para usuarios autenticados](https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api?apiVersion=2022-11-28#primary-rate-limit-for-authenticated-users)**.
+
+Se considera como "peticiones autenticadas" a la API de GitHub, todas aquellas que sean efectuadas con una autenticación por token de acceso. En el caso de una petición con token de acceso, cada token posee una limitación de **5000 peticiones por hora** para usuarios gratuitos, y un límite de **15000 peticiones por hora** para usuarios Enterprise.
+
+---
+
+### 2.3. Limitaciones secundarias.
+
+> [!IMPORTANT]
+> Referencia de documentación de GitHub: **[Límites secundarios](https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api?apiVersion=2022-11-28#about-secondary-rate-limits)**.
+
+Hay algunos límites secundarios que GitHub posee en su API, con la finalidad de mitigar ataques DDoS o similares. Entre la lista de limitaciones secundarias que le importan a Ren'PyHub, son las siguientes:
+
+* **Peticiones simultáneas:**
+
+  Se admite un máximo de 100 peticiones simultáneas a la API.
+
+* **Peticiones por minuto a un solo endpoint:**
+
+  No puedes hacer más de 900 peticiones en 1 minuto a un único endpoint de la API.
+
+
+
+---
+
 <h4 align = "center"> ¿Donde quieres ir ahora? </h4>
 <h5 align = "center">
     <a href="https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/quickstart%E2%80%90esp"> Inicio rápido </a> | 
