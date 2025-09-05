@@ -2,7 +2,7 @@
   <img width="100%" height="100%" alt="renpyhub-banner" src="https://github.com/user-attachments/assets/c69c9d56-8cf5-4e39-bc3f-170b5f116c94" />
 </p>
 
-<h2 align = "center"> Indicaciones y recomendaciones </h2>
+<h2 align = "center"> Indicaciones y consideraciones </h2>
 
 En esta sección verás todo lo que necesitas saber antes de implementar Ren'PyHub por completo en tu juego, pues el juego debe ser preparado para que funcione con una lógica o flujo de trabajo en específico, si es que pretendes utilizar este plugin para gestionar tus recursos (paquetes RPA). Quédate para conocer más información que deberías tener en cuenta antes de utilizar Ren'PyHub.
 
