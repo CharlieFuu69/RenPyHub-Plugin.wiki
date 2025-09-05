@@ -341,5 +341,6 @@ En el ítem 1 de este tutorial, y en la sección **[Constantes de ajustes](https
 
 <h4 align = "center"> ¿Donde quieres ir ahora? </h4>
 <h5 align = "center">
+    <a href="https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/documentation%E2%80%90esp"> Documentación de Ren'PyHub </a> | 
     <a href="https://github.com/CharlieFuu69/RenPyHub-Plugin"> Inicio del repositorio </a>
 </h5>
