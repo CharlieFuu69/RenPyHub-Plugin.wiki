@@ -17,9 +17,9 @@ Este proyecto de prueba está ajustado para realizar la descarga de tres archivo
 
 ---
 
-## 2. ¿Qué scripts contiene el proyecto de prueba?
+## 2. ¿Qué scripts contiene el plugin?
 
-Aquí te va un resumen explicado al detalle, de qué contiene exactamente el proyecto de muestra de Ren'PyHub. Mira a continuación:
+Aquí te va un resumen explicado al detalle, de qué contiene exactamente el plugin de Ren'PyHub. Mira a continuación:
 
 * **2.1. Script `/game/RenPyHub-Plugin/handlers.rpy`:**
 
