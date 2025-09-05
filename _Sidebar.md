@@ -19,7 +19,12 @@
 [tutorial-esp]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/tutorial%E2%80%90esp
 [tutorial-esp-01]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/tutorial%E2%80%90esp#1-preparar-a-github-para-tu-juego
 [tutorial-esp-01-01]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/tutorial%E2%80%90esp#11-crear-un-repositorio-de-github
-[tutorial-esp-01-01]:
+[tutorial-esp-01-02]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/tutorial%E2%80%90esp#12-creando-el-archivo-de-control-game_statusjson
+[tutorial-esp-01-03]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/tutorial%E2%80%90esp#13-cargando-los-recursos-de-tu-juego-en-un-release
+[tutorial-esp-01-04]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/tutorial%E2%80%90esp#14-c%C3%B3mo-obtener-un-token-de-acceso
+[tutorial-esp-02]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/tutorial%E2%80%90esp#2-implementaci%C3%B3n-de-renpyhub-en-tu-juego
+[tutorial-esp-02-01]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/tutorial%E2%80%90esp#21-c%C3%B3mo-instalar-el-plugin
+[tutorial-esp-02-02]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/tutorial%E2%80%90esp#22-configurando-renpyhub
 
 
 <h2 align = "center"> Índice | Index </h2>
@@ -49,13 +54,15 @@
 >
 > * [1. Preparar a GitHub para tu juego][tutorial-esp-01]
 >    *    [1.1. Crear un repositorio de GitHub.][tutorial-esp-01-01]
->    *    [1.2. Creando el archivo de control `game_status.json`.]
->    *    [1.3. Cargando los recursos de tu juego en un Release.]
->    *    [1.4. ¿Cómo obtener un Token de Acceso?]
-> * [2. Implementación de Ren'PyHub en tu juego.]
->    *    [2.1. ¿Cómo instalar el plugin?]
->    *    [2.2. Configurando Ren'PyHub.]
+>    *    [1.2. Creando el archivo de control `game_status.json`.][tutorial-esp-01-02]
+>    *    [1.3. Cargando los recursos de tu juego en un Release.][tutorial-esp-01-03]
+>    *    [1.4. ¿Cómo obtener un Token de Acceso?][tutorial-esp-01-04]
+> * [2. Implementación de Ren'PyHub en tu juego.][tutorial-esp-02]
+>    *    [2.1. ¿Cómo instalar el plugin?][tutorial-esp-02-01]
+>    *    [2.2. Configurando Ren'PyHub.][tutorial-esp-02-02]
 
 ---
 
 #### English-speaking users
+
+Soon...
