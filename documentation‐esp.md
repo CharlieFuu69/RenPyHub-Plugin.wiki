@@ -300,6 +300,6 @@ El script `handlers.rpy`, además de tener los manipuladores de datos, posee una
 
 <h4 align = "center"> ¿Donde quieres ir ahora? </h4>
 <h5 align = "center">
-    <a href="https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/advices%E2%80%90esp"> Indicaciones y recomendaciones </a> | 
+    <a href="https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/advices%E2%80%90esp"> Indicaciones y consideraciones </a> | 
     <a href="https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/tutorial%E2%80%90esp"> Tutorial de implementación </a>
 </h5>
