@@ -2,11 +2,12 @@
   <img width="100%" height="100%" alt="renpyhub-banner" src="https://github.com/user-attachments/assets/c69c9d56-8cf5-4e39-bc3f-170b5f116c94" />
 </p>
 
-<h2 align = "center"> Página principal | Main page </h3>
+<h2 align = "center"> Página principal | Main page </h2>
 
 ---
 
 > [!NOTE]
+>
 > _**[ESP]:** Esta documentación puede estar sujeta a cambios a medida de que el plugin vaya recibiendo actualizaciones. Considera estar atento a las actualizaciones y a las nuevas adiciones en la documentación._
 >
 > _**[ENG]:** This documentation may be subject to change as the plugin receives updates. Please be sure to stay tuned for updates and new additions to the documentation._
