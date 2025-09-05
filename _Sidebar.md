@@ -5,7 +5,10 @@
 
 [advices-esp]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/advices%E2%80%90esp
 [advices-esp-01]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/advices%E2%80%90esp#1-c%C3%B3mo-deber%C3%ADas-organizar-tu-juego
-[advices-esp-02]: 
+[advices-esp-02]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/advices%E2%80%90esp#2-l%C3%ADmites-de-la-api-de-github
+[advices-esp-02-01]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/advices%E2%80%90esp#21-peticiones-no-autenticadas
+[advices-esp-02-02]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/advices%E2%80%90esp#22-peticiones-autenticadas
+[advices-esp-02-03]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/advices%E2%80%90esp#23-limitaciones-secundarias
 
 [documentation-esp]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/documentation%E2%80%90esp
 [documentation-esp-01]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/documentation%E2%80%90esp#1-archivo-de-control-del-juego
@@ -40,6 +43,9 @@
 **[Indicaciones y consideraciones][advices-esp]**
 > * [1. ¿Cómo deberías organizar tu juego?][advices-esp-01]
 > * [2. Límites de la API de GitHub][advices-esp-02]
+>    *    [2.1. Peticiones no autenticadas.][advices-esp-02-01]
+>    *    [2.2. Peticiones autenticadas.][advices-esp-02-02]
+>    *    [2.3. Limitaciones secundarias.][advices-esp-02-03]
 
 **[Documentación de Ren'PyHub][documentation-esp]**
 >
