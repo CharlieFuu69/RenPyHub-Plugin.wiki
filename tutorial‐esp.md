@@ -195,7 +195,7 @@ Los Tokens de acceso son un método de autenticación para realizar consultas a 
 
 En este ítem trataremos la parte de integrar Ren'PyHub en tu juego, pues a este punto ya terminamos de preparar el lado de GitHub, y ahora solo queda implementar el sistema del lado del juego. Aquí veremos cómo utilizar de manera apropiada los elementos que pone a disposición Ren'PyHub para el usuario final.
 
-### 2.1. ¿Cómo instalar el plugin en tu juego?
+### 2.1. ¿Cómo instalar el plugin?
 
 Para que el juego pueda comenzar a trabajar con Ren'PyHub, debes descargar el plugin desde el **[Release más reciente](https://github.com/CharlieFuu69/RenPyHub-Plugin/releases)** en este repositorio. Para instalarlo, solo necesitas descargar el archivo `Ren'PyHub-Plugin.zip` y descomprimir su contenido dentro de la carpeta `/game` de tu juego. El procedimiento es sumamente sencillo:
 
@@ -217,7 +217,7 @@ Las screens en la ruta `/RenPyHub-Plugin/screens.rpy` ya vienen prefabricadas pa
 
 ---
 
-### 2.2 Configurando Ren'PyHub en tu juego.
+### 2.2 Configurando Ren'PyHub.
 
 Ahora llegó el momento donde necesitaremos algunos datos importantes que fueron señalados en este tutorial. Estos datos importantes son los siguientes:
 
