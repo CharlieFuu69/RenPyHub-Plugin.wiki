@@ -260,7 +260,9 @@ En el ítem 1 de este tutorial, y en la sección **[Constantes de ajustes](https
 
 * **Paso 2: Agregar el flujo de trabajo en el `label splashscreen`.**
 
-  En la secuencia de arranque, el `label splashscreen` es el primero en ejecutarse cuando se renderiza la pantalla de juego, y es utilizada generalmente para mostrar una pantalla de bienvenida al jugador, antes de lanzar el menú principal del juego. Antes de que se ejecute cualquier cosa en el `label splashscreen`, introduciremos el siguiente flujo de trabajo:
+  En la secuencia de arranque, el `label splashscreen` es el primero en ejecutarse cuando se renderiza la pantalla de juego, y es utilizada generalmente para mostrar una pantalla de bienvenida al jugador, antes de lanzar el menú principal del juego. Resulta que en este label es donde ocurrirá la fase de comprobación de actualizaciones y descarga de datos.
+
+  Imaginemos un caso hipotético donde tenemos el `label splashscreen` en `script.rpy`. Dentro de este label, debemos anteponer ante cualquier cosa, un llamado al label `seq_check_updates`, tal como se aprecia a continuación:
 
   ```renpy
   label splashscreen:
@@ -272,8 +274,9 @@ En el ítem 1 de este tutorial, y en la sección **[Constantes de ajustes](https
     ## ejecutándose normalmente si no se encuentran actualizaciones.
 
     return
-
-
+  ```
+  Probablemente te estés preguntando de donde salió ese label llamado `seq_check_updates`. Este label está dentro del script `RenPyHub-Plugin/workflow.rpy`, que contiene todo el flujo de trabajo estándar del plugin. El código del script `workflow.rpy` se ve así:
+  ```renpy
   ## -------------------------------------------------------------------------- ##
   ## Flujo de trabajo de Ren'PyHub
 
@@ -282,29 +285,28 @@ En el ítem 1 de este tutorial, y en la sección **[Constantes de ajustes](https
   
       ## Instancia a la clase UpdateHandler()
       $ cdn = UpdateHandler()
-  
+
       call screen check_updates
-  
+
       ## ¿El ejecutable necesita actualizarse?
       if cdn.exit == "update":
           call screen msg_global_update
-  
-      ## ¿Hay una fase de mantenimiento?
+
+      ## ¿Hay una fase de mantenimiento? (Opcional)
       elif cdn.exit == "offline":
           call screen msg_maintenance_notice
-  
-      ## Si el tamaño calculado de descarga es mayor a 0 bytes, entonces
-      ## muestra la pantalla de confirmación de descarga
+
+      ## ¿Hay archivos pendientes de actualizar o descargar?
       elif cdn.exit == "download":
           call screen msg_dl_confirmation
-  
+
           ## Instancia la clase DownloadHandler() para realizar la descarga
           $ download = DownloadHandler(
               packages=cdn.downloads,  ## La lista de paquetes pendientes de descargar
               rootdir=config.gamedir,  ## Aapunta a la carpeta /game
               bufsize=25600            ## Búfer: 25 kiB
           )
-  
+
           ## Salta a la secuencia de descargas
           jump seq_download
   
@@ -322,8 +324,8 @@ En el ítem 1 de este tutorial, y en la sección **[Constantes de ajustes](https
       ## Cierra el juego y lo ejecuta de nuevo
       $ renpy.quit(save=False, relaunch=True)
   ```
-> [!NOTE]
-> Por si no lo sabías, el `label splashscreen`, así como los labels del flujo de trabajo de Ren'PyHub, pueden estar en cualquier script e incluso puedes crear uno nuevo y situar el código ahí. Puedes probar mientras tanto colocando ese código en el script `script.rpy` de tu proyecto.
+
+  Si agregas la llamada `call seq_check_updates` justo al empezar el `label splashscreen`... listo. Ya tienes implementado por completo a Ren'PyHub en tu juego.
 
 ---
 
