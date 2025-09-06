@@ -18,7 +18,7 @@ Para alojar los paquetes de recursos de tu juego en GitHub, necesitamos de algo 
 
 * **Paso 1: Localizar la página principal de tu cuenta, y crear un repositorio.**
 
-  <img width="713" height="410" alt="image" src="https://github.com/user-attachments/assets/c7810058-1b15-47a7-9bad-c95f68c18518" />
+  <img width="713" height="410" alt="image" src="https://github.com/user-attachments/assets/d4a0d29f-2410-4e08-8292-1a932d70abda" />
 
   En la esquina superior izquierda de la pantalla hay un botón verde que tiene un ícono de libro. Presiónalo para que se abra una página con el panel de creación de repositorios.
 
@@ -26,7 +26,7 @@ Para alojar los paquetes de recursos de tu juego en GitHub, necesitamos de algo 
 
 * **Paso 2: Dar un nombre al repositorio.**
 
-  <img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/02f3fd74-84c5-4db7-8338-8a242d23857a" />
+  <img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/57835684-7665-4a4a-8ea8-89c65d34837e" />
 
   Lo primero que se te pedirá es darle un nombre a tu repositorio (este es muy importante), y de manera opcional puedes agregar una descripción, el cual no es precisamente relevante para el funcionamiento de Ren'PyHub. El nombre es muy importante porque es un dato que se requerirá más adelante.
 
@@ -34,7 +34,7 @@ Para alojar los paquetes de recursos de tu juego en GitHub, necesitamos de algo 
 
 * **Paso 3: Configurar el repositorio a crear.**
 
-  <img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/c1d223cc-5ef5-4dbf-bdce-37788543d3a2" />
+  <img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/809bb919-8f22-4be1-89f8-cdfaf2bc3ae6" />
 
   En este punto se te pedirá configurar la visibilidad del repositorio (rectángulo rojo). Si quieres que tu proyecto y tus assets sean públicos, entonces en la opción **"Choose visibility"**, elige la opción **"Public"**. En el caso contrario de que no quieras exponer tus paquetes de recursos al público, entonces elige la opción **"Private"**.
 
@@ -45,7 +45,7 @@ Para el caso de este tutorial, elegiremos hacer un repositorio privado. Para que
 
 Por último, presiona **"Create repository"**, y ya estará listo tu nuevo repositorio. Cuando se haya creado tu repositorio, siguiendo las instrucciones de arriba, se verá algo así:
 
-<img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/e6027d42-8634-4d30-b52a-294f39a825f7" />
+<img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/aa684caf-c57d-4e41-8b99-a4745499fd1b" />
 
 En este tutorial nuestro repositorio hipotético se llamará **`cool-first-repo`**, cuyo nombre debemos tener en cuenta debido a que es un dato requerido.
 
@@ -57,7 +57,7 @@ En este punto seguiremos con crear el archivo de control, el cual tiene como pro
 
 * **Paso 1: Crear un nuevo archivo en los directorios del repositorio.**
 
-  <img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/033403fb-c401-4f59-8421-a8e8619a914c" />
+  <img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/bed9a9b0-4c67-4f8b-b9a9-942ded02cea4" />
 
   En la página de inicio de tu repositorio, encima de la vista de archivos verás un botón que dice **"Add file"**. Al presionarlo se desplegará un menú contextual en el que presionarás **"Create new file"** (rectángulo púrpura).
 
@@ -65,7 +65,7 @@ En este punto seguiremos con crear el archivo de control, el cual tiene como pro
 
 * **Paso 2: Renombrar archivo y escribir el contenido.**
 
-  <img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/c24268fa-bf7e-41e3-8a81-55a03f09a098" />
+  <img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/0fb76409-1cc4-4f79-88ff-fe3f41e9cf2a" />
 
   Cuando se abra la vista de edición de archivo, lo primero será escribir el nombre del archivo. En el campo superior (rectángulo verde lima) debes escribir como nombre `game_status.json`. Luego, como contenido del archivo escribes el fragmento visible en el screenshot, cuya estructura fue explicada en detalle en la sección **[Archivo de control del juego](https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/documentation%E2%80%90esp#1-archivo-de-control-del-juego)** de la documentación de Ren'PyHub. En este caso de ejemplo, la versión de nuestro juego es `1.0`, y su estado Online es `true` (está en operación).
 
@@ -76,13 +76,13 @@ En este punto seguiremos con crear el archivo de control, el cual tiene como pro
 
 * **Paso 3: Confirmar la creación del archivo.**
 
-  <img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/e4bf9699-e8ff-4df5-8d32-dbd5b6e13f70" />
+  <img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/dabeafdd-465b-47d1-a657-c44bfc7cb41b" />
 
   Para confirmar la creación del archivo de control, presiona el botón **"Commit changes..."**. Aparecerá una ventana emergente para que escribas los detalles de tu confirmación (opcional). Presiona nuevamente **"Commit changes"** y el archivo de control estará creado en la ruta raíz de tu repositorio.
 
 Cuando el archivo de control se haya confirmado, será visible en la vista de archivos de tu repositorio:
-<img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/a484e8ae-cf8f-4920-9b6c-de9760cfd2f9" />
 
+<img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/e253a77e-e24c-4c87-a439-034f81ffd1ee" />
 
 ---
 
@@ -92,7 +92,7 @@ Ahora llegó el momento en que aprenderás a crear un Release para cargar tus re
 
 * **Paso 1: Localizar la sección para crear Releases.**
   
-  <img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/ec20a0ab-517f-4ee5-886f-95b6affdc8bc" />
+  <img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/33ee694c-c740-4a5b-9a08-5a877e2b9511" />
 
   En la página de inicio de tu repositorio, en el área derecha de la pantalla verás un apartado **"Releases"**. Presiona donde dice **"Create a new release"** y se abrirá el panel de creación de releases.
 
@@ -100,7 +100,7 @@ Ahora llegó el momento en que aprenderás a crear un Release para cargar tus re
 
 * **Paso 2: Configurar el Tag del release.**
 
-  <img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/5d5f89d2-4d5e-46d5-a8ea-9c2857c4e225" />
+  <img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/64f9526d-a88a-4d65-9319-7647a0dac75e" />
 
   El tag del release es muy importante, ya que también es un dato requerido por el plugin al momento de funcionar. Para crearlo, debes presionar el botón **"Tag"** (rectángulo verde lima), y en el campo de entrada escribes el tag que le quieras dar. En el caso del tutorial, consideraremos a `cdn-test` como el Tag de este release.
 
@@ -110,12 +110,13 @@ Ahora llegó el momento en que aprenderás a crear un Release para cargar tus re
 
 * **Paso 3: Subir los paquetes de recursos al release.**
 
-  <img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/0ebb81f5-984f-4454-b8ae-ecf9c0a5198f" />
+  <img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/bf26c88d-13ea-42da-b7e4-859ed485fc1c" />
 
   Si haces scroll hacia abajo, verás que hay una caja que dice **"Attach binaries by dropping them here or selecting them"**. Busca los paquetes en tu computadora, selecciónalos y luego arrastra hasta esa caja. Ahí comenzará la subida de los archivos y se irán listando como aparece en el screenshot. Cuando los paquetes se hayan subido por completo, presiona **"Publish release"**.
 
 Cuando el release haya sido creado, se verá así:
-<img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/38356ba8-e9f8-46a6-845a-5db92b63a85f" />
+
+<img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/f42da5a0-7bfe-4f87-a99c-2119c88e9108" />
 
 Los paquetes RPA adjuntados en el release se listan en la parte inferior (rectángulo verde lima). Para Ren'PyHub, estos son los archivos que automáticamente listará para considerarlos en la descarga o en actualizaciones.
 
@@ -133,7 +134,7 @@ Los Tokens de acceso son un método de autenticación para realizar consultas a 
 
 * **Paso 1: Localizar la página de inicio de tu cuenta.**
   
-  <img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/413db3e6-7326-4247-bbd9-67b49512a877" />
+  <img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/63904a10-f3dd-4f51-914c-d253292aa098" />
 
   En la página de inicio de tu cuenta, localiza el ícono de tu perfil en el área superior derecha de la pantalla. Presiónalo y baja hasta la opción **"Settings"**.
 
@@ -141,7 +142,7 @@ Los Tokens de acceso son un método de autenticación para realizar consultas a 
 
 * **Paso 2: Ir a los ajustes de desarrollador.**
 
-  <img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/e9acf30e-7d41-4139-a622-d5099588998c" />
+  <img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/d297169c-ab5c-4d04-8762-83d1affa9d6d" />
 
   Al abrir el panel de configuración de cuentas, pon atención al menú del costado izquierdo. Haz scroll hacia abajo hasta que encuentres el botón **"Developer settings"**. Haz click en ese botón para acceder a los ajustes de desarrollador.
 
@@ -149,7 +150,7 @@ Los Tokens de acceso son un método de autenticación para realizar consultas a 
 
 * **Paso 3: Abrir el panel de creación de Tokens.**
 
-  <img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/771f1631-d3c9-4709-b93a-6d6de170af1d" />
+  <img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/f37bb883-9c49-4691-9f3a-793688634ad3" />
 
   Cuando abras los ajustes de desarrollador verás ese menú pequeño. Presiona la pestaña **"Personal access tokens"**, y luego selecciona la opción **"Fine-grained tokens"** (es el más recomendado para este caso). Cuando se despliegue la vista de tokens creados, debes crear uno presionando **"Generate new token"**.
 
@@ -157,7 +158,7 @@ Los Tokens de acceso son un método de autenticación para realizar consultas a 
 
 * **Paso 4: Configurar los aspectos básicos del Token.**
 
-  <img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/ddc1b840-e7bb-43dd-a29d-eaa5e0ccc998" />
+  <img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/7afba9be-64e0-4f41-81d0-b0e0e23dff8b" />
 
   Lo primero que se te pedirá será agregarle un nombre a tu Token (rectángulo verde lima), que tiene una mera finalidad de mantener organizados tus tokens creados en tu cuenta de GitHub. Luego debes ajustar la fecha de expiración del token (rectángulo púrpura), es decir, la validez del token de acceso que vayas a configurar. Recomiendo ajustar la fecha de expiración (opción **"Custom"**) en un periodo de 1 año, pues es buena práctica que el token se vaya renovando cada ciertos tramos de tiempo.
 
@@ -165,7 +166,7 @@ Los Tokens de acceso son un método de autenticación para realizar consultas a 
 
 * **Paso 5: Asignar acceso a un solo repositorio en específico.**
 
-  <img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/241363bf-3254-4b12-af94-4343f481f721" />
+  <img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/05a62b7a-3107-4ff9-af7b-4ddb4dbe3721" />
 
   Esta sin duda es la mejor práctica, sobre todo si tu cuenta tiene varios repositorios. Un poco más abajo de configurar la expiración del token, te encontrarás con la configuración de acceso de repositorios. Selecciona la opción **"Only select repositories"** (rectángulo verde lima), y selecciona el repositorio donde tienes alojados los paquetes de recursos de tu juego. En el caso del tutorial, estamos trabajando con un repositorio llamado **`cool-first-repo`** (rectángulo púrpura).
 
@@ -173,7 +174,7 @@ Los Tokens de acceso son un método de autenticación para realizar consultas a 
 
 * **Paso 6: Configurar los permisos de acceso del token.**
 
-  <img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/b38f11c3-356b-4c1a-a308-e58752ad013f" />
+  <img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/3fc4f92e-a7e8-4156-96fc-006425b27bbb" />
 
   Si haces scroll hacia abajo, te encontrarás con el área para ajustar los permisos que tendrá el token sobre tu repositorio. Esto es muy importante ya que esto define las acciones que se pueden hacer a través de la API de GitHub con tu repositorio. Para agregar permisos, presiona el botón **"Add permissions"** (rectángulo verde lima), y busca el permiso **"Contents"**. Se te agregará este permiso seguido de **"Metadata"** (que es requerido por el permiso "Contents"). Luego, asegúrate que el acceso sea de solo lectura seleccionando siempre **"Read-only"** (rectángulos púrpura).
 
@@ -183,7 +184,7 @@ Los Tokens de acceso son un método de autenticación para realizar consultas a 
 
 * **Paso 7: Guardar el token creado.**
 
-  <img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/c4953e10-17f8-416b-8905-7e305f0da78a"/>
+  <img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/f3112958-996d-43c1-a112-cf5ed626a933"/>
 
   Cuando hayas creado el token, en tu lista de tokens creados aparecerá el token para que lo copies y lo guardes en alguna parte. Tal como advierte GitHub, cópialo porque luego no podrás verlo nuevamente.
 
@@ -199,7 +200,7 @@ En este ítem trataremos la parte de integrar Ren'PyHub en tu juego, pues a este
 
 Para que el juego pueda comenzar a trabajar con Ren'PyHub, debes descargar el plugin desde el **[Release más reciente](https://github.com/CharlieFuu69/RenPyHub-Plugin/releases)** en este repositorio. Para instalarlo, solo necesitas descargar el archivo `Ren'PyHub-Plugin.zip` y descomprimir su contenido dentro de la carpeta `/game` de tu juego. El procedimiento es sumamente sencillo:
 
-<img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/e210d996-9367-4a70-bb9b-af147ded1170" />
+<img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/39156cbe-9c53-43f6-a45b-ad9fe788c37f" />
 
 El contenido del archivo ZIP es el siguiente:
 ```
@@ -208,6 +209,7 @@ El contenido del archivo ZIP es el siguiente:
 |    |    /config.rpy
 |    |    /handlers.rpy
 |    |    /screens.rpy
+|    |    /workflow.rpy
 |    |    /ui_frame_notify.png
 ```
 Las screens en la ruta `/RenPyHub-Plugin/screens.rpy` ya vienen prefabricadas para que su integración en tu juego sea lo mas inmediata posible. De manera adicional si tienes conocimientos en Lenguaje de Screens, puedes personalizarlas en caso de que el diseño no sea de tu agrado.
@@ -333,7 +335,7 @@ En el ítem 1 de este tutorial, y en la sección **[Constantes de ajustes](https
 
   Este sin lugar a dudas es el momento de mayor nerviosismo, porque no sabemos si funcionará o no. Con todo lo que realizamos anteriormente, el juego ya está listo para ejecutar, y este sería el comportamiento esperado:
 
-  https://github.com/user-attachments/assets/762fcd11-2724-44fc-9428-9496df420bcb
+  https://github.com/user-attachments/assets/808783df-b032-40b5-ad25-2f353dbcaecd
 
   Si has seguido los pasos tal como se indicó en este tutorial, ¡ya estás usando Ren'PyHub en toda su extensión!
 
