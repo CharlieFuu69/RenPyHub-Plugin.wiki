@@ -19,7 +19,7 @@ En esta sección verás de manera más detallada el uso de las clases, funciones
 
 El archivo de control es simplemente un archivo JSON llamado `game_status.json` que se coloca en la ruta raíz del repositorio que has creado, y contiene los datos básicos para controlar el comportamiento de tu juego de manera remota. Este archivo debe verse así en las carpetas de tu repositorio:
 
-<img width="80%" height="80%" alt="image" src="https://github.com/user-attachments/assets/0a9eb2a1-19b8-4226-9f6c-e036922e76f5" />
+<img width="80%" height="80%" alt="image" src="https://github.com/user-attachments/assets/693e9ba8-6638-46c6-98bc-01e2f72b01db" />
 
 _Estructura de ejemplo del archivo de control JSON:_
 ```json
@@ -96,7 +96,7 @@ El script `config.rpy` tiene como propósito configurar el entorno de trabajo de
 
   Esta constante espera recibir una string con el Tag del release que contiene los recursos de tu juego. Al crear un release en tu repositorio, el tag estará visible junto a un símbolo de etiqueta:
 
-  <img width="362" height="85" alt="image" src="https://github.com/user-attachments/assets/1e52beee-5640-4f7a-a5d6-5036eab8844d" />
+  <img width="362" height="85" alt="image" src="https://github.com/user-attachments/assets/31b39740-5300-4cdc-8ab7-3c6dc8e7a990" />
 
   _(Por defecto: `""`)_
 
@@ -134,7 +134,7 @@ El script `handlers.rpy` contiene el "núcleo" de Ren'PyHub, es decir, los eleme
     
     Este valor corresponde al tiempo en segundos, antes de considerar una conexión como 'tiempo de respuesta agotado'.
 
-    _(Por defecto: `10`)_
+    _(Por defecto: `10` segundos)_
 
   ---
   
@@ -223,13 +223,13 @@ El script `handlers.rpy` contiene el "núcleo" de Ren'PyHub, es decir, los eleme
  
     Un número entero que representa el tamaño del búfer de descarga de datos, en bytes. Idealmente, se recomienda un tamaño de búfer que sea un múltiplo de 8.
 
-    _(Por defecto: `1024`)_
+    _(Por defecto: `1024` bytes)_
 
   - **`http_timeout` (int):**
     
     Este valor corresponde al tiempo en segundos, antes de considerar una conexión como 'tiempo de respuesta agotado'.
 
-    _(Por defecto: `10`)_
+    _(Por defecto: `10` segundos)_
 
   ---
 
@@ -258,7 +258,6 @@ El script `handlers.rpy` contiene el "núcleo" de Ren'PyHub, es decir, los eleme
     <img width="60%" height="60%" alt="image" src="https://github.com/user-attachments/assets/aa27962a-ef64-462c-ba59-7d1fddbe9ffc" />
 
     _(Debe ser llamado en una screen que se actualiza constantemente, tal como se aprecia en el código del proyecto de muestra.)_
-
 
 ---
 
