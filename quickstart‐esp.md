@@ -1,3 +1,6 @@
+<!-- Links de utilidad pública --->
+[latest-release]: https://github.com/CharlieFuu69/RenPyHub-Plugin/releases/latest
+
 <p align="center">
   <img width="100%" height="100%" alt="renpyhub-banner" src="https://github.com/user-attachments/assets/c69c9d56-8cf5-4e39-bc3f-170b5f116c94" />
 </p>
@@ -8,7 +11,7 @@
 
 Actualmente Ren'PyHub pone a disposición de todos los usuarios un proyecto de ejemplo que contiene el flujo de trabajo esperado para el sistema de descargas, incluyendo un diseño de UI de prueba.
 
-Puedes adquirir el proyecto de prueba yendo al **[Release más reciente]()**, o bien, clonando directamente el repositorio en tu directorio de proyectos de Ren'Py, usando el siguiente comando:
+Puedes adquirir el proyecto de prueba yendo al **[Release más reciente][latest-release]**, o bien, clonando directamente el repositorio en tu directorio de proyectos de Ren'Py, usando el siguiente comando:
 ```
 git clone https://github.com/CharlieFuu69/RenPyHub-Plugin.git
 ```
@@ -35,37 +38,37 @@ Aquí te va un resumen explicado al detalle, de qué contiene exactamente el plu
 
   - **2.2.2. Screen `download_assets`:**
  
-    <img width="60%" height="60%" alt="image" src="https://github.com/user-attachments/assets/aa27962a-ef64-462c-ba59-7d1fddbe9ffc" />
+    <img width="60%" height="60%" alt="image" src="https://github.com/user-attachments/assets/4b8cb8c6-1ecb-4d76-956b-614fdcbcb8c8" />
  
     Esta screen posee el flujo de trabajo para la descarga de recursos (en caso de que sea requerido). Al igual que en la screen `check_updates`, esta screen espera hasta que el proceso de descarga de datos termine, o bien, aborda los errores que hayan ocurrido durante la descarga. En un caso de uso real, esta screen y su flujo deben estar presentes de manera obligatoria.
 
   - **2.2.3. Screen `msg_dl_confirmation`:**
  
-    <img width="60%" height="60%" alt="image" src="https://github.com/user-attachments/assets/f0696317-b736-4848-93a9-48fa0c036358" />
+    <img width="60%" height="60%" alt="image" src="https://github.com/user-attachments/assets/7eab4e15-6b8d-4b7d-8e70-863f37629902" />
  
     Esta screen es una ventana de notificación para confirmar una eventual descarga de recursos. Tiene como objetivo mostrar el tamaño total esperado a descargar, y avisar que la velocidad de descarga puede variar en función del tráfico presente en GitHub, o de la calidad de conexión a internet. En un caso de uso real, esta screen es opcional de agregar, pero es recomendable mostrarle al jugador una confirmación antes de descargar los recursos.
 
   - **2.2.4. Screen `msg_global_update`:**
  
-    <img width="60%" height="60%" alt="image" src="https://github.com/user-attachments/assets/9793d7a2-4ebf-4ee7-9180-19516c2c2492" />
+    <img width="60%" height="60%" alt="image" src="https://github.com/user-attachments/assets/5708b378-dcf0-449d-b848-38141c7c556a" />
 
     Esta screen es una ventana de notificación para anunciar al jugador que hay una nueva versión disponible del juego. Se muestra si la versión adjuntada en el archivo de control `game_status.json` difiere de la versión existente en la constante `config.version` de `options.rpy`, con el objetivo de que el jugador vaya al sitio web del desarrollador y descargue el nuevo ejecutable compilado del juego. En un caso de uso real, se recomienda que esta screen sea implementada.
 
   - **2.2.5. Screen `msg_maintenance_notice`:**
  
-    <img width="60%" height="60%" alt="image" src="https://github.com/user-attachments/assets/24572267-cc9f-4ab2-9c5e-049d183de0f4" />
+    <img width="60%" height="60%" alt="image" src="https://github.com/user-attachments/assets/7e2f1f40-3b19-4dd5-8741-1afa54110209" />
  
     Esta screen es una ventana de notificación que se muestra cuando el juego se encuentra bajo labores de mantenimiento (si aplica), cuyo comportamiento es controlado desde el archivo de control `game_status.json`. En un caso de uso real, es meramente opcional el implementar labores de mantenimiento, pero puede ser útil si quieres que el jugador no acceda temporalmente al juego mientras estés actualizando paquetes alojados en tu repositorio de GitHub.
 
   - **2.2.6. Screen `msg_dl_network_error`:**
  
-    <img width="60%" height="60%" alt="image" src="https://github.com/user-attachments/assets/79056316-ab93-489d-aa39-9a6fd5983d08" />
+    <img width="60%" height="60%" alt="image" src="https://github.com/user-attachments/assets/b50164e1-ed74-4d11-986b-393f3a4afd6b" />
  
     Esta screen es una ventana de notificación que se muestra cuando ocurre un error de conexión durante el procedimiento de búsqueda de actualizaciones (`UpdateHandler()`) o durante la descarga de datos (`DownloadHandler()`). En un caso de uso real, esta screen debería ser implementada de manera obligatoria para poder notificar errores durante la marcha.
 
   - **2.2.7. Screen `msg_dl_complete`:**
  
-    <img width="60%" height="60%" alt="image" src="https://github.com/user-attachments/assets/52bb5d45-9f37-4096-8daa-ad25bbc2fbf1" />
+    <img width="60%" height="60%" alt="image" src="https://github.com/user-attachments/assets/ab1e0484-fae4-4a52-bdf1-eb913bfd1e55" />
  
     Esta screen es una ventana de notificación que se muestra cuando el proceso de descarga de datos termina de manera exitosa. En un caso de uso real, se recomienda implementar esta screen para avisar al jugador de que el juego necesita ser reiniciado para aplicar los cambios.
 
