@@ -11,7 +11,7 @@
 
 Actualmente Ren'PyHub pone a disposición de todos los usuarios un proyecto de ejemplo que contiene el flujo de trabajo esperado para el sistema de descargas, incluyendo un diseño de UI de prueba.
 
-Puedes adquirir el proyecto de prueba yendo al **[Release más reciente][latest-release]**, o bien, clonando directamente el repositorio en tu directorio de proyectos de Ren'Py, usando el siguiente comando:
+Puedes adquirir el proyecto de prueba clonando directamente el repositorio en tu directorio de proyectos de Ren'Py, usando el siguiente comando:
 ```
 git clone https://github.com/CharlieFuu69/RenPyHub-Plugin.git
 ```
