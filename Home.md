@@ -11,14 +11,14 @@
 > [!NOTE]
 > _Esta documentación puede estar sujeta a cambios a medida de que el plugin vaya recibiendo actualizaciones. Considera estar atento a las actualizaciones y a las nuevas adiciones en la documentación._
 
-En esta wiki encontrarás toda la información que necesitas para implementar la gestión de assets de Ren'Py, usando la infraestructura de GitHub.
+En esta wiki encontrarás toda la información que necesitas para implementar el **Gestor de Assets de Ren'PyHub**, usando la infraestructura de GitHub.
 
 ***[English]:***
 
 > [!NOTE]
 > _**[ENG]:** This documentation may be subject to change as the plugin receives updates. Please be sure to stay tuned for updates and new additions to the documentation._
 
-In this wiki, you'll find all the information you need to implement Ren'Py asset management using GitHub's infrastructure.
+In this wiki, you'll find all the information you need to implement **Ren'PyHub Asset Manager** using GitHub's infrastructure.
 
 ---
 
