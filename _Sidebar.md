@@ -30,6 +30,11 @@
 [tutorial-esp-02-01]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/tutorial%E2%80%90esp#21-c%C3%B3mo-instalar-el-plugin
 [tutorial-esp-02-02]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/tutorial%E2%80%90esp#22-configurando-renpyhub
 
+<!-- Documentación en inglés-->
+[quickstart-eng]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/quickstart%E2%80%90eng
+[quickstart-eng-01]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/quickstart%E2%80%90eng#1-get-the-sample-project
+[quickstart-eng-02]: https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/quickstart%E2%80%90eng#2-what-scripts-does-the-plugin-contain
+
 
 <h2 align = "center"> Índice | Index </h2>
 
@@ -73,4 +78,7 @@
 
 #### English-speaking users
 
-Soon...
+**[Quick start][quickstart-esp]**
+>
+> * [1. Get the sample project][quickstart-eng-01]
+> * [2. What scripts does the plugin contain?][quickstart-eng-02]
