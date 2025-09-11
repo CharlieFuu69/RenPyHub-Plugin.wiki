@@ -25,5 +25,5 @@ In this wiki, you'll find all the information you need to implement **Ren'PyHub 
 <h4 align = "center"> ¿Quieres dar un vistazo antes de empezar? | Want to take a look before you start? </h4>
 <h5 align = "center">
     <a href="https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/quickstart%E2%80%90esp"> Inicio rápido </a> |
-    <a href=""> Quick start </a>
+    <a href="https://github.com/CharlieFuu69/RenPyHub-Plugin/wiki/quickstart%E2%80%90eng"> Quick start </a>
 </h5>
